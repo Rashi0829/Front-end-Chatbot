@@ -1,0 +1,216 @@
+
+/* Universal CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main Sidebar */
+.container {
+  width: 260px;
+  min-height: 100vh;
+
+  background: #172033;
+
+  padding: 25px 15px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  color: white;
+  font-family: Arial, sans-serif;
+
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Logo */
+.logo {
+  width: 75px;
+  height: 75px;
+
+  border-radius: 50%;
+  object-fit: cover;
+
+  margin-bottom: 12px;
+}
+
+/* Heading */
+.frontend {
+  font-size: 23px;
+  font-weight: bold;
+
+  color: #38bdf8;
+  text-align: center;
+}
+
+.Ask {
+  font-size: 12px;
+  color: #aab5c8;
+
+  margin-top: 8px;
+  margin-bottom: 35px;
+
+  letter-spacing: 2px;
+}
+
+/* Professional Home Button */
+.Home {
+  width: 100%;
+  padding: 14px 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #38bdf8;
+
+  color: #172033;
+
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+
+  border: 1px solid #38bdf8;
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  box-shadow: 0 4px 12px rgba(56, 189, 248, 0.15);
+
+  transition: all 0.3s ease;
+
+  margin-bottom: 25px;
+}
+
+/* Home Hover */
+.Home:hover {
+  background: transparent;
+
+  color: #38bdf8;
+
+  border: 1px solid #38bdf8;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 5px 15px rgba(56, 189, 248, 0.15);
+}
+
+/* Home Click */
+.Home:active {
+  transform: scale(0.97);
+}
+
+/* Home Focus */
+.Home:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 4px;
+}
+
+/* Technology Section */
+.frontendImage {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 15px;
+
+  margin-top: 10px;
+}
+
+/* Individual Technology */
+.techItem {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  color: #e2e8f0;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* Technology Images */
+.techItem img {
+  width: 32px;
+  height: 32px;
+
+  object-fit: contain;
+}
+
+/* Technology Hover */
+.techItem:hover {
+  background: #263750;
+
+  color: #38bdf8;
+
+  transform: translateX(5px);
+}
+
+/* Motivational Note */
+.Note {
+  width: 100%;
+
+  margin-top: auto;
+  padding: 18px 10px;
+
+  background: #263750;
+
+  border-radius: 12px;
+
+  border-left: 4px solid #38bdf8;
+
+  text-align: center;
+}
+
+.Note h1 {
+  font-size: 16px;
+  line-height: 1.6;
+
+  color: #38bdf8;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+  .container {
+    width: 210px;
+    padding: 20px 12px;
+  }
+
+  .frontend {
+    font-size: 19px;
+  }
+
+  .Home {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .techItem {
+    font-size: 14px;
+  }
+
+  .techItem img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .Note h1 {
+    font-size: 14px;
+  }
+
+}
